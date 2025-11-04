@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global News Today - グローバルニュース</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #333;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .date {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .news-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+            padding: 25px;
+            background-color: #fafafa;
+            border-radius: 8px;
+            border-left: 4px solid #007bff;
+        }
+
+        .english, .japanese {
+            padding: 15px;
+        }
+
+        .english {
+            border-right: 2px solid #e0e0e0;
+        }
+
+        h2 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        .english h2::before {
+            content: "🇬🇧 ";
+        }
+
+        .japanese h2::before {
+            content: "🇯🇵 ";
+        }
+
+        h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .category {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .news-item {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .english {
+                border-right: none;
+                border-bottom: 2px solid #e0e0e0;
+                padding-bottom: 20px;
+            }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Global News Today / 今日のグローバルニュース</h1>
+            <p class="date">November 4, 2025 / 2025年11月4日</p>
+        </header>
+
+        <!-- News Item 1: US Elections -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">Politics</span>
+                <h2>English</h2>
+                <h3>U.S. Off-Year Elections Held</h3>
+                <p>Off-year elections are taking place across the United States on November 4, 2025. Key races include gubernatorial elections in Virginia and New Jersey, and the mayoral race in New York City.</p>
+                <p>More than 1.4 million New Yorkers have already cast ballots in Tuesday's mayoral election — the city's highest turnout since 2001. The race features candidates Andrew Cuomo, Zohran Mamdani, and Curtis Sliwa.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">政治</span>
+                <h2>日本語</h2>
+                <h3>米国で中間選挙実施</h3>
+                <p>2025年11月4日、米国全土で中間選挙が行われています。主な選挙はバージニア州とニュージャージー州の知事選、およびニューヨーク市長選です。</p>
+                <p>ニューヨーク市では、すでに140万人以上が投票を済ませており、2001年以来の最高投票率となっています。候補者にはアンドリュー・クオモ、ゾーラン・マムダニ、カーティス・スリワが含まれます。</p>
+            </div>
+        </div>
+
+        <!-- News Item 2: Dick Cheney -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">Breaking News</span>
+                <h2>English</h2>
+                <h3>Former VP Dick Cheney Dies at 84</h3>
+                <p>Former Vice President Dick Cheney has passed away at the age of 84. Cheney served as the 46th Vice President of the United States under President George W. Bush from 2001 to 2009.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">速報</span>
+                <h2>日本語</h2>
+                <h3>ディック・チェイニー元副大統領が84歳で死去</h3>
+                <p>ディック・チェイニー元副大統領が84歳で死去しました。チェイニー氏は2001年から2009年まで、ジョージ・W・ブッシュ大統領の下で第46代副大統領を務めました。</p>
+            </div>
+        </div>
+
+        <!-- News Item 3: Peru-Mexico Relations -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">International</span>
+                <h2>English</h2>
+                <h3>Peru Severs Diplomatic Ties with Mexico</h3>
+                <p>Peruvian Foreign Minister Hugo de Zela announced that Peru has decided to sever diplomatic relations with Mexico. The decision comes after Mexico granted asylum to former Peruvian Prime Minister Betssy Chávez.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">国際</span>
+                <h2>日本語</h2>
+                <h3>ペルーがメキシコと外交関係を断絶</h3>
+                <p>ペルーのウーゴ・デ・ゼラ外相は、ペルー政府がメキシコとの外交関係を断絶することを決定したと発表しました。この決定は、メキシコがベッツィ・チャベス元ペルー首相に亡命を認めたことを受けたものです。</p>
+            </div>
+        </div>
+
+        <!-- News Item 4: Gaza Security Force -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">International</span>
+                <h2>English</h2>
+                <h3>U.S. Proposes International Security Force for Gaza</h3>
+                <p>The United States has sent a draft resolution to U.N. Security Council members proposing the establishment of an international security force (ISF) in Gaza until the end of 2027. Officials aim to vote in the coming weeks with deployment by January.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">国際</span>
+                <h2>日本語</h2>
+                <h3>米国、ガザへの国際治安部隊設立を提案</h3>
+                <p>米国は国連安全保障理事会のメンバーに対し、2027年末までガザに国際治安部隊（ISF）を設立する決議案を提出しました。当局は数週間以内に投票を行い、1月までに部隊を配備することを目指しています。</p>
+            </div>
+        </div>
+
+        <!-- News Item 5: Sudan Famine -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">Humanitarian</span>
+                <h2>English</h2>
+                <h3>Famine Detected in Sudan Regions</h3>
+                <p>The Integrated Food Security Phase Classification review committee reports that famine has been detected in two Sudanese regions: Darfur and South Kordofan. The crisis is worsened by fighting between the Sudanese Armed Forces and the Rapid Support Forces, which blocks humanitarian access.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">人道危機</span>
+                <h2>日本語</h2>
+                <h3>スーダンで飢饉を確認</h3>
+                <p>食糧安全保障段階分類統合委員会は、スーダンの2つの地域（ダルフールと南コルドファン）で飢饉が検出されたと報告しています。スーダン軍と即応支援部隊の戦闘により人道支援へのアクセスが阻まれ、危機が悪化しています。</p>
+            </div>
+        </div>
+
+        <!-- News Item 6: OpenAI-AWS Deal -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">Technology</span>
+                <h2>English</h2>
+                <h3>OpenAI Signs $38B Cloud Deal with AWS</h3>
+                <p>OpenAI has signed a monumental seven-year, $38 billion cloud computing agreement with Amazon Web Services (AWS) — marking its first major partnership with a leading cloud provider.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">テクノロジー</span>
+                <h2>日本語</h2>
+                <h3>OpenAIがAWSと380億ドルのクラウド契約を締結</h3>
+                <p>OpenAIは、Amazon Web Services（AWS）と7年間で380億ドルの記念碑的なクラウドコンピューティング契約を締結しました。これは主要クラウドプロバイダーとの初めての大規模パートナーシップとなります。</p>
+            </div>
+        </div>
+
+        <!-- News Item 7: Hippocratic AI -->
+        <div class="news-item">
+            <div class="english">
+                <span class="category">Technology</span>
+                <h2>English</h2>
+                <h3>Healthcare AI Startup Reaches $3.5B Valuation</h3>
+                <p>Healthcare AI startup Hippocratic AI has reached a $3.5 billion valuation after fresh funding from top-tier investors betting on ethical AI in medicine.</p>
+            </div>
+            <div class="japanese">
+                <span class="category">テクノロジー</span>
+                <h2>日本語</h2>
+                <h3>医療AIスタートアップが35億ドルの評価額に到達</h3>
+                <p>医療AIスタートアップのHippocratic AIは、医療における倫理的AIに賭ける一流投資家からの新規資金調達により、35億ドルの評価額に達しました。</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>MVP Global News / MVPグローバルニュース</p>
+            <p>Static sample page / 静的サンプルページ</p>
+        </footer>
+    </div>
+</body>
+</html>
